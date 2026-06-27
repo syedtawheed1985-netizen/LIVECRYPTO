@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Widget metadata.
+    minWidth/minHeight chosen for a 4×3 cell block on the S26 Ultra's high-density screen.
+    updatePeriodMillis is capped at 30 min by Android OS — actual 5-min refresh is
+    driven by WorkManager + AlarmManager in WidgetRefreshService.
+-->
+<appwidget-provider
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="180dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:maxResizeWidth="400dp"
+    android:maxResizeHeight="300dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_layout"
+    android:configure="com.cryptowidget.WidgetConfigActivity"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable|configuration_optional"
+    android:description="@string/widget_description"
+    android:previewImage="@drawable/ic_widget_icon" />

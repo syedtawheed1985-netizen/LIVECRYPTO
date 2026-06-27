@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Reusable row for one coin: symbol | price | qty | % change badge
+    Included 5× in widget_layout via <include>
+    IDs are re-mapped in code using RemoteViews with the include's id as a container.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="26dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="2dp">
+
+    <!-- Colour dot -->
+    <View
+        android:id="@+id/coin_dot"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:background="@drawable/dot_shape"
+        android:layout_marginEnd="6dp" />
+
+    <!-- Symbol -->
+    <TextView
+        android:id="@+id/coin_symbol"
+        android:layout_width="34dp"
+        android:layout_height="wrap_content"
+        android:text="BTC"
+        android:textColor="#E8ECF4"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/coin_price"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="$67,432"
+        android:textColor="#E8ECF4"
+        android:textSize="11sp"
+        android:fontFamily="monospace" />
+
+    <!-- Holdings quantity -->
+    <TextView
+        android:id="@+id/coin_qty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="0.4821"
+        android:textColor="#7A85A3"
+        android:textSize="10sp"
+        android:fontFamily="monospace"
+        android:gravity="end" />
+
+    <!-- % change badge -->
+    <TextView
+        android:id="@+id/coin_change"
+        android:layout_width="52dp"
+        android:layout_height="18dp"
+        android:text="+2.34%"
+        android:textColor="#00C076"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="@drawable/badge_green"
+        android:layout_marginStart="6dp" />
+
+</LinearLayout>

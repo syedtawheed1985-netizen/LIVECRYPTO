@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoDesk</string>
+    <string name="widget_name">CryptoDesk Portfolio Widget</string>
+    <string name="widget_description">Live crypto portfolio: prices, holdings &amp; 24h % change — refreshes every 5 min</string>
+</resources>

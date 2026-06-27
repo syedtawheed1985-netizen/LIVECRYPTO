@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0E1A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Logo + title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CryptoDesk Widget"
+            android:textColor="#F0B90B"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configure your holdings once. Live prices refresh every 5 minutes."
+            android:textColor="#7A85A3"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Section: API (read-only) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BINANCE READ-ONLY API"
+            android:textColor="#7A85A3"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_api_key"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="API Key"
+            android:textColorHint="#7A85A3"
+            android:textColor="#E8ECF4"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:background="@drawable/input_bg"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:inputType="text"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/et_api_secret"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="API Secret"
+            android:textColorHint="#7A85A3"
+            android:textColor="#E8ECF4"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:background="@drawable/input_bg"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:inputType="textPassword"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Security note -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/note_bg"
+            android:padding="12dp"
+            android:orientation="horizontal"
+            android:gravity="top"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔒  Create a Read-Only API key on Binance with no withdrawal or trading permissions. Keys are stored encrypted in the device keystore and never leave your phone."
+                android:textColor="#7A85A3"
+                android:textSize="12sp"
+                android:lineSpacingExtra="3dp" />
+        </LinearLayout>
+
+        <!-- Section: Holdings -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOLDINGS (quantities)"
+            android:textColor="#7A85A3"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter how much of each coin you hold. Used to calculate total value and P&amp;L."
+            android:textColor="#7A85A3"
+            android:textSize="12sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- BTC -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+            <TextView android:layout_width="50dp" android:layout_height="wrap_content"
+                android:text="BTC" android:textColor="#F7931A" android:textStyle="bold" android:textSize="14sp"/>
+            <EditText android:id="@+id/et_btc" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:hint="0.0000" android:textColorHint="#7A85A3"
+                android:textColor="#E8ECF4" android:fontFamily="monospace" android:textSize="14sp"
+                android:background="@drawable/input_bg" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <!-- ETH -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+            <TextView android:layout_width="50dp" android:layout_height="wrap_content"
+                android:text="ETH" android:textColor="#627EEA" android:textStyle="bold" android:textSize="14sp"/>
+            <EditText android:id="@+id/et_eth" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:hint="0.0000" android:textColorHint="#7A85A3"
+                android:textColor="#E8ECF4" android:fontFamily="monospace" android:textSize="14sp"
+                android:background="@drawable/input_bg" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <!-- BNB -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+            <TextView android:layout_width="50dp" android:layout_height="wrap_content"
+                android:text="BNB" android:textColor="#F0B90B" android:textStyle="bold" android:textSize="14sp"/>
+            <EditText android:id="@+id/et_bnb" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:hint="0.0000" android:textColorHint="#7A85A3"
+                android:textColor="#E8ECF4" android:fontFamily="monospace" android:textSize="14sp"
+                android:background="@drawable/input_bg" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <!-- SOL -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+            <TextView android:layout_width="50dp" android:layout_height="wrap_content"
+                android:text="SOL" android:textColor="#9945FF" android:textStyle="bold" android:textSize="14sp"/>
+            <EditText android:id="@+id/et_sol" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:hint="0.0000" android:textColorHint="#7A85A3"
+                android:textColor="#E8ECF4" android:fontFamily="monospace" android:textSize="14sp"
+                android:background="@drawable/input_bg" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <!-- XRP -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <TextView android:layout_width="50dp" android:layout_height="wrap_content"
+                android:text="XRP" android:textColor="#346AA9" android:textStyle="bold" android:textSize="14sp"/>
+            <EditText android:id="@+id/et_xrp" android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:hint="0.0000" android:textColorHint="#7A85A3"
+                android:textColor="#E8ECF4" android:fontFamily="monospace" android:textSize="14sp"
+                android:background="@drawable/input_bg" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <!-- Save button -->
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Save &amp; Add Widget to Home"
+            android:textColor="#0B0E1A"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:background="@drawable/btn_gold_bg"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btn_test"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Test Connection"
+            android:textColor="#E8ECF4"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:background="@drawable/btn_ghost_bg" />
+
+    </LinearLayout>
+</ScrollView>

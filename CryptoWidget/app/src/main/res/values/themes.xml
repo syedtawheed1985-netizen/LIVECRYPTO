@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CryptoWidget" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:colorBackground">#0B0E1A</item>
+        <item name="android:textColorPrimary">#E8ECF4</item>
+        <item name="android:statusBarColor">#0B0E1A</item>
+        <item name="android:navigationBarColor">#0B0E1A</item>
+    </style>
+
+    <style name="Theme.CryptoWidget.Config" parent="Theme.CryptoWidget">
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+</resources>
